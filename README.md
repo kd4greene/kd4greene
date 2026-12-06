@@ -1,6 +1,7 @@
 #### ⭐ Featured work
 
-| | Project | |
+| | Project | About |
+|---|---|---|
 |---|---|---|
 | 🗳️ | [**The Changing Structure of Presidential Vote Choice**](https://github.com/kd4greene/predicting-presidential-vote-choice) | 9 model families on 12,676 ANES voters (2016–2024): **.998 AUC**, ablations, voter clustering |
 | 🤖 | [**Autonomous SQL Analyst**](https://github.com/kd4greene/llm-sql-analyst-agent) | Tool-calling LLM agent over a sandboxed, read-only DuckDB that writes its own data-backed safety report · CLI, 25 tests, CI |
